@@ -6,14 +6,14 @@ keybinds:
   pc_close_loop: "!+v"
 
 paths:
-  trenchbroom: I:\Quake\TrenchBroom-Win64-v2024.1-Release
+  trenchbroom: E:\Quake\TrenchBroom-Win64-v2024.1-Release
   trenchbroom_preferences: C:\Users\Rabbit\AppData\Roaming\TrenchBroom\Preferences.json
-  ericw: I:\Quake\ericw
+  ericw: E:\Quake\ericw
   engine_exes:
-    - I:\Quake\Game\engines\quakespasm.exe
-    - I:\Quake\Game\engines\ironwail.exe
-  configs: I:\Quake\cfg
-  maps: I:\Quake\Dev\maps
+    - E:\Quake\Game\engines\quakespasm.exe
+    - E:\Quake\Game\engines\ironwail.exe
+  configs: E:\Quake\cfg
+  maps: E:\Quake\Dev\maps
 
 cfg_whitelist:
   remobilize.cfg:
@@ -88,19 +88,19 @@ jampack:
 # whitelist for files
 submit:
   allowed:
-    - mapsrc/*.map
-    - mapsrc/*.yaml
-    - mapsrc/*.py
-    - sound/**/*.wav
-    - music/*
-    - track*.*
-    - maps/*.bsp
-    - maps/*.lit
-    - gfx/env/*.tga
-    - gfx/env/**/*.tga
-    - readme/*
-    - progs/**/*.mdl
-    - textures/**/*.*
+    - "**/mapsrc/*.map"
+    - "**/mapsrc/*.yaml"
+    - "**/mapsrc/*.py"
+    - "**/sound/**/*.wav"
+    - "**/music/*"
+    - "**/track*.*"
+    - "**/maps/*.bsp"
+    - "**/maps/*.lit"
+    - "**/gfx/env/*.tga"
+    - "**/gfx/env/**/*.tga"
+    - "**/readme/*"
+    - "**/progs/**/*.mdl"
+    - "**/textures/**/*.*"
 
 template:
   touch: # folders to create
@@ -116,8 +116,6 @@ template:
   copy: # files to copy
     - file: assets\template.map
       destination: mapsrc/{mapstem}.map
-    - file: assets\template.yaml
-      destination: mapsrc/{mapstem}.yaml
     - file: assets/todo.md
       destination: todo.md
     - file: assets/readme.md
@@ -159,3 +157,5 @@ symlink:
     destination: music
   - target: textures/{mapstem}
     destination: textures
+  - target: progs/{mapstem}
+    destination: progs
